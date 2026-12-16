@@ -7,6 +7,7 @@ const translations = {
     nav_gallery: "Gallery",
     nav_services: "Services",
     nav_school: "Photo School",
+    nav_photographers: "Photographers",
     nav_book: "Book Now",
     nav_contact: "Contact",
     hero_eyebrow: "Pavilioni",
@@ -114,6 +115,7 @@ const translations = {
     nav_gallery: "გალერეა",
     nav_services: "სერვისები",
     nav_school: "ფოტოსკოლა",
+    nav_photographers: "ფოტოგრაფები",
     nav_book: "დაჯავშნა",
     nav_contact: "კონტაქტი",
 
