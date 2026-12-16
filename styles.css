@@ -920,8 +920,9 @@ h1, h2, h3, h4 {
   max-width: 1000px;
   margin-inline: auto;
 }
-.photographer-card { overflow: hidden; background: var(--color-white); }
-.photographer-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photographer-card { overflow: hidden; background: #f7f5f2}
+.photographer-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3%; cursor: pointer; transition: opacity 0.5s var(--ease-premium), transform 0.5s var(--ease-premium); }
+.photographer-card:hover .photographer-image { transform: scale(1.05); opacity: 0.85; border-radius: 3%; }
 .photographer-info { padding: clamp(1.25rem, 3vw, 2rem); }
 .photographer-name { margin-bottom: 0.75rem; font-size: clamp(1.25rem, 2vw, 1.6rem); }
 .photographer-bio { color: var(--color-gray); line-height: 1.7; }

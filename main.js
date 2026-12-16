@@ -83,9 +83,9 @@ const translations = {
     photographers_label: "Photographers",
     photographers_title: "Our Photographers",
     photographer_1_name: "Kristine Abdaladze",
-    photographer_1_bio: "Sample bio — replace: Kristine loves natural light, candid moments, and telling personal stories through photography.",
-    photographer_2_name: "Giorgi Tsaava",
-    photographer_2_bio: "Sample bio — replace: Giorgi enjoys creating expressive portraits and sharing his passion for photography with others.",
+    photographer_1_bio: "Kristine Abdaladze graduated from Giorgi Tsaava’s Photography School and is actively involved in various fields of photography. She works on studio photoshoots, as well as event and corporate photography projects. She continuously gains new experience and develops her professional skills.",
+    photographer_2_name: "Tamo Jincharadze",
+    photographer_2_bio: "Tamo Jincharadze graduated from Giorgi Tsaava’s Photography School and actively participates in various photography projects. She works on studio photoshoots, as well as event and corporate photography sessions. She strives to approach each project with an individual perspective and a creative vision.",
 
     booking_label: "Reservations",
     booking_title: "Book Your Session",
@@ -199,9 +199,9 @@ const translations = {
     photographers_label: "ფოტოგრაფები",
     photographers_title: "ჩვენი ფოტოგრაფები",
     photographer_1_name: "ქრისტინე აბდალაძე",
-    photographer_1_bio: "სანიმუშო ტექსტი — შესაცვლელია: ქრისტინეს უყვარს ბუნებრივ სინათლეზე ფოტოგრაფია და პირადი ისტორიების გადმოცემა.",
-    photographer_2_name: "გიორგი ცაავა",
-    photographer_2_bio: "სანიმუშო ტექსტი — შესაცვლელია: გიორგის უყვარს გამომსახველობითი პორტრეტების შექმნა და ფოტოგრაფიის ცოდნის გაზიარება.",
+    photographer_1_bio: "ქრისტინე აბდალაძემ დაასრულა გიორგი ცაავას ფოტოსკოლა და აქტიურად არის ჩართული სხვადასხვა მიმართულების ფოტოგადაღებებში. მუშაობს როგორც სტუდიურ ფოტოსესიებზე, ასევე ღონისძიებებისა და კორპორატიულ გადაღებებზე. მუდმივად იღებს ახალ გამოცდილებას და პროფესიულად ვითარდება.",
+    photographer_2_name: "თამო ჯინჭარაძე",
+    photographer_2_bio: "თამო ჯინჭარაძემ დაასრულა გიორგი ცაავას ფოტოსკოლა და აქტიურად მონაწილეობს სხვადასხვა ტიპის ფოტოპროექტებში. მუშაობს როგორც სტუდიურ გადაღებებზე, ასევე ღონისძიებებსა და კორპორატიულ ფოტოსესიებზე. ცდილობს თითოეულ პროექტს ინდივიდუალური ხედვითა და შემოქმედებითი მიდგომით მიუდგეს.",
 
 
     booking_label: "ჯავშანი",
