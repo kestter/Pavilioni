@@ -911,6 +911,21 @@ h1, h2, h3, h4 {
 
 .school-image img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
 
+/* fotografebi */
+.photographers { padding: var(--section-pad-y) 0; }
+.photographer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  max-width: 1000px;
+  margin-inline: auto;
+}
+.photographer-card { overflow: hidden; background: var(--color-white); }
+.photographer-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photographer-info { padding: clamp(1.25rem, 3vw, 2rem); }
+.photographer-name { margin-bottom: 0.75rem; font-size: clamp(1.25rem, 2vw, 1.6rem); }
+.photographer-bio { color: var(--color-gray); line-height: 1.7; }
+
 /* bookiing */
 .booking { padding: var(--section-pad-y) 0; background: var(--color-white); }
 
@@ -1116,6 +1131,7 @@ h1, h2, h3, h4 {
   .lightbox-nav { font-size: 1.1rem; }
   .contact-map { min-height: 260px; }
   .services {display: flex;}
+  .photographer-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 430px) {

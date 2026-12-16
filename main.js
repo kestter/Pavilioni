@@ -80,6 +80,13 @@ const translations = {
     school_p4: "The program includes practical studio lessons as well as outdoor photography sessions, allowing participants to develop their skills through real-world experience. ",
     school_cta: "Registration",
 
+    photographers_label: "Photographers",
+    photographers_title: "Our Photographers",
+    photographer_1_name: "Kristine Abdaladze",
+    photographer_1_bio: "Sample bio — replace: Kristine loves natural light, candid moments, and telling personal stories through photography.",
+    photographer_2_name: "Giorgi Tsaava",
+    photographer_2_bio: "Sample bio — replace: Giorgi enjoys creating expressive portraits and sharing his passion for photography with others.",
+
     booking_label: "Reservations",
     booking_title: "Book Your Session",
     form_name: "Full Name",
@@ -187,6 +194,15 @@ const translations = {
     school_p:"გიორგი ცაავას ფოტოგრაფიის ლექციათა სერია აერთიანებს პროფესიულ ცოდნასა და პრაქტიკულ გამოცდილებას.",
     school_p4:"კურსის განმავლობაში მონაწილეები გაეცნობიან ფოტოგრაფიის ძირითად პრინციპებს, შეისწავლიან მხატვრულ და სტუდიურ ფოტოგრაფიას. პროგრამა მოიცავს როგორც სტუდიურ პრაქტიკულ გაკვეთილებს, ისე გასვლით გადაღებებს. ",
     school_cta: "რეგისტრაცია",
+
+
+    photographers_label: "ფოტოგრაფები",
+    photographers_title: "ჩვენი ფოტოგრაფები",
+    photographer_1_name: "ქრისტინე აბდალაძე",
+    photographer_1_bio: "სანიმუშო ტექსტი — შესაცვლელია: ქრისტინეს უყვარს ბუნებრივ სინათლეზე ფოტოგრაფია და პირადი ისტორიების გადმოცემა.",
+    photographer_2_name: "გიორგი ცაავა",
+    photographer_2_bio: "სანიმუშო ტექსტი — შესაცვლელია: გიორგის უყვარს გამომსახველობითი პორტრეტების შექმნა და ფოტოგრაფიის ცოდნის გაზიარება.",
+
 
     booking_label: "ჯავშანი",
     booking_title: "დაჯავშნეთ სესია",
