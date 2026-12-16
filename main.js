@@ -23,6 +23,8 @@ const translations = {
     news_cat_offers: "Offers",
     news_cat_video: "Event",
     news_cat_exhibition: "Exhibition",
+    news_cat_holiday: "Seasonal",
+    news_cat_holiday: "Seasonal",
     news_1_title: "New Photo School Group",
     news_1_text: "Giorgi Tsaava’s lecture series opens registration for a new group. The course covers artistic and studio photography, with practical lessons and outdoor shoots.",
     news_author_name: "Giorgi Tsaava",
@@ -32,9 +34,11 @@ const translations = {
     news_3_title: "Exhibition as Part of the Caravan Art Forum",
     news_3_text: "On September 16, as part of the Caravan Art Forum, an exhibition featuring the works of students from Giorgi Tsaava’s Photography School was held at Pavilioni Photography Studio. The exhibition was attended by participants of the Caravan Art Forum from various countries. International guests viewed the works of Georgian students, discovered their creative perspectives, and explored the stories they created through photography.",
     news_number_label: "Upcoming Events...",
-    news_number_text: "No events scheduled",
+    news_number_text: "Photo School Registration Starts Soon",
     news_4_title: "September 12 | Social Evening",
     news_4_text: "On September 12, Pavilioni brought together music, flavors, and people in one space. The dishes from Café Tuta, the lively atmosphere, and relaxed conversations created an evening that became a space for meeting and making new connections.",
+    news_5_title: "New Year Photoshoots at Pavilioni",
+    news_5_text_2: "Pavilioni is ready for New Year photoshoots! 🎄 A New Year fairytale awaits you in the studio: natural Christmas trees, festive decorations, and a special atmosphere to bring a magical mood to your photos.",
 
     about_label: "About Us",
     about_title: "The Art of Photography, Perfected",
@@ -138,6 +142,8 @@ const translations = {
     news_cat_offers: "შეთავაზებები",
     news_cat_video: "ღონისძიება",
     news_cat_exhibition: "გამოფენა",
+    news_cat_holiday: "საახალწლო",
+    news_cat_holiday: "საახალწლო",
     news_1_title: "ფოტოსკოლის ახალი ჯგუფი",
     news_1_text: "გიორგი ცაავას ლექციათა სერიაზე ახალი ჯგუფის რეგისტრაცია დაიწყო. კურსი მოიცავს მხატვრულ და სტუდიურ ფოტოგრაფიას, პრაქტიკულ გაკვეთილებსა და გასვლით გადაღებებს.",
     news_author_name: "გიორგი ცაავა",
@@ -147,10 +153,12 @@ const translations = {
     news_3_title: "გამოფენა ქარავან არტ ფორუმის ფარგლებში",
     news_3_text: "16 სექტემბერს, ქარავან არტ ფორუმის ფარგლებში, ფოტოსტუდია „პავილიონში“ გიორგი ცაავას ფოტოსკოლის სტუდენტების ნამუშევრების გამოფენა გაიმართა. გამოფენას სხვადასხვა ქვეყნიდან ჩამოსული ქარავან არტ ფორუმის მონაწილეები ესწრებოდნენ. საერთაშორისო სტუმრებმა დაათვალიერეს ქართველი სტუდენტების ნამუშევრები, გაეცნენ მათ შემოქმედებით ხედვას და ფოტოგრაფიის მიმართულებით შექმნილ ისტორიებს.",
     news_number_label: "მომავალი ღონისძიებები...",
-    news_number_text: "მომავალი ღონისძიებები არ არის დაგეგმილი",
+    news_number_text: "ფოტოსკოლის რეგისტრაცია მალე დაიწყება",
     news_4_title: "12 სექტემბერი | სოციალური საღამო",
     news_4_text: "12 სექტემბერს პავილიონმა ერთ სივრცეში მუსიკა, გემო და ადამიანები გააერთიანა. კაფე თუთას კერძებმა, ცოცხალმა ატმოსფერომ და თავისუფალმა საუბრებმა შექმნა საღამო, რომელიც შეხვედრისა და ახალი ნაცნობობების სივრცედ იქცა.",
-
+    news_5_title: "საახალწლო გადაღებები პავილიონში",
+    news_5_text_2: "პავილიონი უკვე მზად არის საახალწლო გადაღებებისთვის! 🎄 სტუდიაში საახალწლო ზღაპარი დაგხვდებათ  ბუნებრივი ნაძვის ხეები, სადღესასწაულო დეკორაციები და განსაკუთრებული გარემო, რომელიც თქვენს ფოტოებს ჯადოსნურ განწყობას შესძენს.",
+  
     about_label: "ჩვენ შესახებ",
     about_title: "ფოტოგრაფიის ხელოვნება სრულყოფილებამდე",
     about_p1: "პავილიონი არის თანამედროვე ფოტოსტუდია და შემოქმედებითი სივრცე ქუთაისში. სტუდია აერთიანებს პროფესიონალურ გარემოს, ესთეტიკურ ინტერიერსა და მრავალფეროვან სერვისებს, რაც საშუალებას გაძლევთ ნებისმიერი იდეა თანამედროვე და გამორჩეულ ვიზუალურ ნამუშევრად აქციოთ. ",
@@ -339,6 +347,7 @@ function initCarousel(root) {
   const dotsWrap = root.querySelector(".about-carousel-dots");
   const prevBtn = root.querySelector(".about-carousel-arrow.prev");
   const nextBtn = root.querySelector(".about-carousel-arrow.next");
+  const slideLabel = root.dataset.slideLabel || "photo";
 
   if (slides.length <= 1) {
     if (prevBtn) prevBtn.hidden = true;
@@ -357,7 +366,7 @@ function initCarousel(root) {
     dot.type = "button";
     dot.className = "dot" + (i === 0 ? " active" : "");
     dot.setAttribute("role", "tab");
-    dot.setAttribute("aria-label", `Go to photo ${i + 1}`);
+    dot.setAttribute("aria-label", `Go to ${slideLabel} ${i + 1}`);
     dot.addEventListener("click", () => goTo(i));
     dotsWrap.appendChild(dot);
   });
@@ -370,6 +379,9 @@ function initCarousel(root) {
   }
 
   function goTo(i) {
+    slides[index].querySelectorAll("iframe").forEach((frame) => {
+      frame.contentWindow?.postMessage(JSON.stringify({ event: "command", func: "pauseVideo", args: [] }), "*");
+    });
     index = (i + slides.length) % slides.length;
     render();
   }
